@@ -1224,5 +1224,53 @@ const CALENDARIO = [
       palabraNueva: { titulo: "Promesa", contenido: "Una promesa bonita no es una frase lanzada al aire: es una intención que se cuida con hechos, respeto y constancia." },
       buenasNoches: { titulo: "Cierra el día con calma", contenido: "No hace falta prometer que todo será perfecto. Es mucho más honesto decir que todavía hay curiosidad, ganas y momentos por descubrir. Guarda una de esas ideas para el próximo capítulo. Descansa." }
     }
+  },
+  {
+    dia: 362, categoria: "EL PRÓXIMO CAPÍTULO",
+    youtubeId: "yKNxeF4KMsY", cancionTitulo: "Yellow", cancionArtista: "Coldplay",
+    inspiracionCancion: "Una canción luminosa para mirar hacia adelante sin tener que conocer todos los detalles.",
+    palabraNueva: { palabra: "Posibilidad", significado: "La oportunidad de que algo nuevo ocurra; una puerta que todavía no sabemos a dónde lleva." },
+    cartas: {
+      buenosDias: { titulo: "Un día para mirar hacia adelante", contenido: "Buenos días. Hoy quiero dejarte una idea sencilla: todavía hay un montón de cosas que no has vivido y que podrían sorprenderte. No tienes que tener el mapa completo ni decidirlo todo ahora. Basta con conservar esa curiosidad que te hace probar, cambiar de opinión y descubrir caminos. Que hoy aparezca una posibilidad bonita." },
+      mensajePrincipal: { titulo: "EL PRÓXIMO CAPÍTULO", contenido: "Elijan algo que nunca hayan hecho juntos y que sí les dé curiosidad: una clase corta, una receta nueva, una ruta para caminar, una noche temática en casa o una actividad que siempre han pospuesto. Cada uno propone una idea y entre los dos escogen una para llevar a cabo. No tiene que ser espectacular; tiene que ser algo que les dé ganas de decir «vamos a hacerlo»." },
+      palabraNueva: { titulo: "Posibilidad", contenido: "La posibilidad es ese espacio entre lo que somos hoy y lo que todavía podemos llegar a vivir. No exige garantías: solamente un poco de curiosidad y disposición." },
+      buenasNoches: { titulo: "Cierra el día con cariño", contenido: "Ojalá hoy te hayas permitido imaginar algo distinto. A veces el futuro empieza con una idea pequeña que nos hace sonreír antes de dormir. Guárdala; quizá pronto se convierta en un recuerdo." }
+    }
+  },
+  {
+    dia: 363, categoria: "ELEGIRSE EN LO COTIDIANO",
+    youtubeId: "-BjZmE2gtdo", cancionTitulo: "Lover", cancionArtista: "Taylor Swift",
+    inspiracionCancion: "Una canción íntima sobre construir un lugar compartido y encontrar belleza en lo cotidiano.",
+    palabraNueva: { palabra: "Elección", significado: "La decisión consciente de dar lugar a algo o a alguien, no solo con palabras, también con acciones." },
+    cartas: {
+      buenosDias: { titulo: "Un día para mirar hacia adelante", contenido: "Buenos días. Hay gestos que no hacen ruido, pero dicen muchísimo: acordarse de algo que el otro contó, preguntar cómo terminó ese día, guardar un momento para conversar. Ojalá hoy recibas uno de esos detalles y también te nazca ofrecer alguno. Que no te falten motivos para sentirte valorada y tranquila." },
+      mensajePrincipal: { titulo: "ELEGIRSE EN LO COTIDIANO", contenido: "Hagan un intercambio de tres cosas: algo que agradecen del otro, algo que les gustaría repetir y algo nuevo que quisieran intentar. Pueden decirlo en persona, por llamada o en notas de voz. No se trata de hacer promesas enormes ni de decir lo que suena bonito; se trata de hablar con honestidad y escuchar sin ponerse a la defensiva. Después elijan una de esas ideas y conviértanla en un gesto concreto." },
+      palabraNueva: { titulo: "Elección", contenido: "Elegir no es controlar el futuro ni asegurar que todo será perfecto. Es mostrar con pequeños actos qué lugar queremos darle a algo en nuestra vida." },
+      buenasNoches: { titulo: "Cierra el día con cariño", contenido: "Que esta noche te acompañe la tranquilidad de no tener que forzar nada. Lo que vale la pena se construye con ganas de ambos, respeto y presencia. Descansa con el corazón liviano." }
+    }
+  },
+  {
+    dia: 364, categoria: "UNA CARTA PARA GUARDAR",
+    youtubeId: "TA1W-pHNKl8", cancionTitulo: "A Thousand Years", cancionArtista: "Christina Perri",
+    inspiracionCancion: "Una balada que habla de tiempo y cariño; acompaña una pausa para reconocer lo que ha significado este recorrido.",
+    palabraNueva: { palabra: "Permanencia", significado: "La huella que deja aquello que, aunque cambie con el tiempo, sigue teniendo un lugar importante en nosotros." },
+    cartas: {
+      buenosDias: { titulo: "Un día para mirar hacia adelante", contenido: "Buenos días. Hoy es uno de esos días para bajar un poquito el ritmo y mirar lo que sí ha florecido. No todo tiene que haber salido como lo imaginabas para haber valido la pena. Hay personas, momentos y versiones de nosotros que nos enseñan algo y se quedan de una manera especial. Que hoy puedas reconocer una de esas cosas." },
+      mensajePrincipal: { titulo: "UNA CARTA PARA GUARDAR", contenido: "Escriban una carta breve titulada «Algo que quiero que recuerdes». Incluyan un momento que les haya hecho bien, una cualidad que admiran y un deseo sincero para lo que viene. Puede ser romántica, divertida o una mezcla de ambas. Guárdenla para releerla en unos meses. No hace falta escribir perfecto: lo importante es que suene a ustedes y que sea verdad." },
+      palabraNueva: { titulo: "Permanencia", contenido: "Permanencia no significa que nada cambie. A veces significa que algo nos transformó tanto que, incluso cuando el momento termina, su huella sigue acompañándonos." },
+      buenasNoches: { titulo: "Cierra el día con cariño", contenido: "Si hoy escribiste algo desde el corazón, no lo corrijas hasta quitarle la vida. Las palabras más valiosas no siempre son las más elegantes; son las que alguien reconoce como tuyas. Buenas noches." }
+    }
+  },
+  {
+    dia: 365, categoria: "FIN DE ESTE RECORRIDO · INICIO DE OTROS",
+    youtubeId: "F5TMU6916U8", cancionTitulo: "Long Live (Taylor's Version)", cancionArtista: "Taylor Swift",
+    inspiracionCancion: "Una canción para celebrar los momentos que se vuelven historia y recordar que todavía quedan capítulos por escribir.",
+    palabraNueva: { palabra: "Continuidad", significado: "La posibilidad de seguir creando, aprendiendo y compartiendo después de llegar a un final." },
+    cartas: {
+      buenosDias: { titulo: "Llegamos al día 365", contenido: "Buenos días. Llegamos al día 365. Y aunque este calendario termina aquí, no quiero que se sienta como si se cerrara una puerta. Fueron 365 pequeñas invitaciones a reír, descansar, imaginar, probar algo nuevo, quererse mejor y guardar momentos. Ojalá alguna de estas ideas se haya quedado contigo y te acompañe mucho después de esta última tarjeta." },
+      mensajePrincipal: { titulo: "FIN DE ESTE RECORRIDO · INICIO DE OTROS", contenido: "El cierre es de ustedes: miren las tarjetas que más les gustaron, elijan tres momentos que quieran repetir y uno que todavía esté pendiente. Si quieren, armen una pequeña cápsula del tiempo con una foto, una nota y una canción para abrirla dentro de un año. Y si este recorrido fue para alguien especial, díganle qué parte les gustaría seguir construyendo fuera de la pantalla. No hay una actividad obligatoria ni una respuesta correcta: el final lo escriben ustedes." },
+      palabraNueva: { titulo: "Continuidad", contenido: "Continuidad es entender que terminar una etapa no borra lo vivido. Lo convierte en parte de la historia y deja espacio para todo lo que todavía puede empezar." },
+      buenasNoches: { titulo: "Las historias no terminan aquí", contenido: "Y llegamos al final. Gracias por abrir cada día, por darle espacio a las palabras, a las canciones, a las ideas y a los pequeños planes. Ojalá este universo haya sido más que 365 tarjetas: que haya sido una colección de momentos para volver a mirar cuando haga falta una sonrisa. Que lo bonito no se quede guardado aquí. Llévalo contigo, hazlo real, cámbialo, mejóralo y sigue escribiendo tus propios días. Este calendario termina; las historias no. Buenas noches." }
+    }
   }
 ];
