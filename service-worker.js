@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aleja-shell-v23';
+const CACHE_NAME = 'aleja-shell-v24';
 const CACHE_PREFIX = 'aleja-shell-';
 const SHELL = [
   './',
@@ -44,8 +44,7 @@ self.addEventListener('fetch', event => {
   const isAppCode =
     request.mode === 'navigate' ||
     request.destination === 'script' ||
-    request.destination === 'style' ||
-    /\\.(?:html|js|css)(?:$|\\?)/i.test(url.pathname);
+    request.destination === 'style';
 
   if (isAppCode) {
     // HTML y código de la aplicación: priorizar siempre la versión publicada.
