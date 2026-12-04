@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aleja-shell-v24';
+const CACHE_NAME = 'aleja-shell-v25';
 const CACHE_PREFIX = 'aleja-shell-';
 const SHELL = [
   './',
