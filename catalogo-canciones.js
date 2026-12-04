@@ -555,6 +555,21 @@ const CATALOGO_CANCIONES = {
       "titulo": "Long Live (Taylor's Version)",
       "artista": "Taylor Swift",
       "youtubeId": "F5TMU6916U8"
+    },
+    {
+      "titulo": "Lovely Day",
+      "artista": "Bill Withers",
+      "youtubeId": "bEeaS6fuUoA"
+    },
+    {
+      "titulo": "Adorn",
+      "artista": "Miguel",
+      "youtubeId": "8dM5QYdTo08"
+    },
+    {
+      "titulo": "Get You (feat. Kali Uchis)",
+      "artista": "Daniel Caesar; Kali Uchis",
+      "youtubeId": "uQFVqltOXRg"
     }
   ],
   "filosofica": [
