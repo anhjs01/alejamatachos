@@ -520,6 +520,41 @@ const CATALOGO_CANCIONES = {
       "titulo": "Camino de Tu Ombligo",
       "artista": "Rupatrupa",
       "youtubeId": "ekfybvh0TRo"
+    },
+    {
+      "titulo": "Come Through",
+      "artista": "H.E.R.; Chris Brown",
+      "youtubeId": "50GjhhyfN_Q"
+    },
+    {
+      "titulo": "Could've Been",
+      "artista": "H.E.R.; Bryson Tiller",
+      "youtubeId": "4hYCmPBlmwc"
+    },
+    {
+      "titulo": "Damage",
+      "artista": "H.E.R.",
+      "youtubeId": "PAFAfhod9TU"
+    },
+    {
+      "titulo": "Yellow",
+      "artista": "Coldplay",
+      "youtubeId": "yKNxeF4KMsY"
+    },
+    {
+      "titulo": "Lover",
+      "artista": "Taylor Swift",
+      "youtubeId": "-BjZmE2gtdo"
+    },
+    {
+      "titulo": "A Thousand Years",
+      "artista": "Christina Perri",
+      "youtubeId": "TA1W-pHNKl8"
+    },
+    {
+      "titulo": "Long Live (Taylor's Version)",
+      "artista": "Taylor Swift",
+      "youtubeId": "F5TMU6916U8"
     }
   ],
   "filosofica": [
@@ -1758,7 +1793,7 @@ const CATALOGO_CANCIONES = {
     {
       "titulo": "Best Part (feat. H.E.R.)",
       "artista": "Daniel Caesar; H.E.R.",
-      "youtubeId": "vBy7FaapGRo"
+      "youtubeId": "hKgl5-lkT8U"
     },
     {
       "titulo": "I Want You Around",
