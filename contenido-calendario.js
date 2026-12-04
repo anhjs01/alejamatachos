@@ -1104,5 +1104,125 @@ const CALENDARIO = [
   {dia:348,categoria:"cercanía con intención",youtubeId:"-KecyWDGFY4",cancionTitulo:"Pass It Off",cancionArtista:"Shyheim; Rubbabandz; Down Low Recka; K-Tez",inspiracionCancion:"El interés se vuelve bonito cuando se comparte y se demuestra con gestos claros, sin juegos que lastimen.",palabraNueva:{palabra:"Correspondencia",significado:"Relación de semejanza o respuesta mutua entre sentimientos, acciones o ideas."},cartas:{buenosDias:{titulo:"Que hoy te encuentren las ganas compartidas",contenido:"Ojalá tengas cerca personas que no solo aparezcan cuando les conviene, sino que también hagan espacio para ti."},mensajePrincipal:{titulo:"Una invitación que deja elegir",contenido:"Piensa en un plan que te gustaría compartir y exprésalo de forma sencilla: qué te gustaría hacer, más o menos cuándo y dejando espacio para que la otra persona proponga. Por ejemplo: «Me gustaría que nos regaláramos una tarde tranquila, ¿qué día te quedaría bien?». La intención se nota más cuando va acompañada de libertad y escucha."},palabraNueva:{titulo:"Correspondencia",contenido:"La correspondencia es una respuesta mutua entre lo que se siente y lo que se ofrece. En los vínculos ayuda a reconocer cuándo el interés y el cuidado van en ambos sentidos."},buenasNoches:{titulo:"Quédate con los gestos que sí responden",contenido:"El cariño no debería sentirse como perseguir una puerta cerrada. Que descanses cerca de lo que te da tranquilidad y reciprocidad."}}},
   {dia:349,categoria:"humor y espontaneidad",youtubeId:"ojCiI9qNJaA",cancionTitulo:"Move It Over Here",cancionArtista:"Shyheim",inspiracionCancion:"El humor compartido puede quitarle solemnidad a un día pesado y devolverle un poco de aire.",palabraNueva:{palabra:"Descomplicarse",significado:"Dejar de tratar algo con excesiva preocupación y abordarlo de manera más sencilla."},cartas:{buenosDias:{titulo:"Hoy no te enredes más de la cuenta",contenido:"Que puedas resolver lo que toca sin convertir cada detalle en un problema gigante. Un poquito de humor también ayuda."},mensajePrincipal:{titulo:"La explicación más absurda",contenido:"Escoge algo cotidiano que te haya salido mal y descríbelo como si fuera una hazaña histórica: «La heroica batalla contra la sábana ajustable» o «El misterio del recipiente sin tapa». Si alguien te sigue el juego, inventen juntos el siguiente capítulo. Reírse de una situación no borra lo difícil, pero a veces permite mirarla con un poco más de aire."},palabraNueva:{titulo:"Descomplicarse",contenido:"Descomplicarse es dejar de añadir dificultad innecesaria y buscar una forma más simple de afrontar algo. No significa ignorar los problemas, sino no agrandarlos."},buenasNoches:{titulo:"No te lleves cada detalle a la almohada",contenido:"Lo que hoy fue un enredo mañana quizá sea una anécdota. Suelta un poco, respira y descansa."}}},
   {dia:350,categoria:"un recuerdo para guardar",youtubeId:"FMYzJekIS8k",cancionTitulo:"The Rugged Onez",cancionArtista:"Shyheim",inspiracionCancion:"Los recuerdos especiales no tienen que ser perfectos ni espectaculares: basta con que sean nuestros.",palabraNueva:{palabra:"Memorabilia",significado:"Objeto o recuerdo que se conserva por su vínculo con una experiencia o persona."},cartas:{buenosDias:{titulo:"Hoy guarda algo de este día",contenido:"Puede ser una foto, una frase, una canción o una tontería que te haga reír después. Que el día no pase sin dejarte algo."},mensajePrincipal:{titulo:"La cajita de los momentos",contenido:"Elige una caja, una carpeta del teléfono o una nota privada para guardar pequeños recuerdos: entradas, fotos, frases, capturas de una conversación bonita o canciones que marcaron un momento. No tienes que llenarla hoy. Empieza con uno y escribe por qué quisieras recordarlo. Con el tiempo se convierte en una colección de instantes que cuentan tu historia."},palabraNueva:{titulo:"Memorabilia",contenido:"Memorabilia es el conjunto de objetos que conservamos por su valor sentimental o histórico. Un recuerdo pequeño puede guardar una historia enorme."},buenasNoches:{titulo:"Que lo vivido tenga un lugar bonito",contenido:"No todo merece quedarse, pero aquello que te hizo bien puede tener su rincón. Descansa y deja que los recuerdos respiren."}}},
-  {dia:351,categoria:"elegir lo que viene",youtubeId:"K1Fesbboyqg",cancionTitulo:"Little Rascals",cancionArtista:"Shyheim",inspiracionCancion:"Cerrar una etapa no significa detenerse: también es abrir espacio para lo que todavía no conocemos.",palabraNueva:{palabra:"Horizonte",significado:"Límite aparente de lo que podemos ver; también representa posibilidades futuras."},cartas:{buenosDias:{titulo:"Mira un poquito más allá",contenido:"Que hoy tengas ilusión por algo que todavía no ha pasado. No necesitas saber cómo será para permitirte esperarlo."},mensajePrincipal:{titulo:"Una promesa pequeña para tu yo del futuro",contenido:"Escribe una promesa realista para la próxima semana: darte una tarde libre, retomar algo que te gusta, llamar a alguien importante, probar una receta o salir a caminar. Que sea algo que dependa de ti y que puedas cumplir sin castigarte si toca moverlo. Las promesas más bonitas no son las más grandes, sino las que nos enseñan a tratarnos con cuidado."},palabraNueva:{titulo:"Horizonte",contenido:"El horizonte es el límite que parece separar el cielo de la tierra. En sentido simbólico, representa las posibilidades y caminos que todavía tenemos por delante."},buenasNoches:{titulo:"Todavía queda mucho por descubrir",contenido:"No necesitas tener todo el futuro resuelto. Basta con guardar una ilusión pequeña y permitir que mañana te acerque un paso. Buenas noches."}}},
+  {dia:351,categoria:"elegir lo que viene",youtubeId:"K1Fesbboyqg",cancionTitulo:"Little Rascals",cancionArtista:"Shyheim",inspiracionCancion:"Cerrar una etapa no significa detenerse: también es abrir espacio para lo que todavía no conocemos.",palabraNueva:{palabra:"Horizonte",significado:"Límite aparente de lo que podemos ver; también representa posibilidades futuras."},cartas:{buenosDias:{titulo:"Mira un poquito más allá",contenido:"Que hoy tengas ilusión por algo que todavía no ha pasado. No necesitas saber cómo será para permitirte esperarlo."},mensajePrincipal:{titulo:"Una promesa pequeña para tu yo del futuro",contenido:"Escribe una promesa realista para la próxima semana: darte una tarde libre, retomar algo que te gusta, llamar a alguien importante, probar una receta o salir a caminar. Que sea algo que dependa de ti y que puedas cumplir sin castigarte si toca moverlo. Las promesas más bonitas no son las más grandes, sino las que nos enseñan a tratarnos con cuidado."},palabraNueva:{titulo:"Horizonte",contenido:"El horizonte es el límite que parece separar el cielo de la tierra. En sentido simbólico, representa las posibilidades y caminos que todavía tenemos por delante."},buenasNoches:{titulo:"Todavía queda mucho por descubrir",contenido:"No necesitas tener todo el futuro resuelto. Basta con guardar una ilusión pequeña y permitir que mañana te acerque un paso. Buenas noches."}}},,
+  {
+    dia: 352, categoria: "UN PLAN SIN PRISA",
+    youtubeId: "wz81aRTqSws", cancionTitulo: "Furious Anger", cancionArtista: "Big L; Shyheim",
+    inspiracionCancion: "Un ritmo con energía para convertir una idea improvisada en un plan que sí sucede.",
+    palabraNueva: { palabra: "Antojo", significado: "Un deseo espontáneo, de esos que aparecen sin pedir permiso y merecen un pequeño espacio." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy no te voy a poner una lista de pendientes disfrazada de buenos deseos. Ojalá encuentres un rato para hacer algo porque sí: escuchar esa canción que te gusta, darte un gusto o salir a tomar aire. Que el día también tenga un espacio que sea solamente tuyo." },
+      mensajePrincipal: { titulo: "UN PLAN SIN PRISA", contenido: "Elijan un antojo sencillo para cumplir en los próximos días: una bebida, una caminata, una película, una comida rica o una tarde sin mirar tanto el reloj. Cada uno propone uno y el otro escoge. La gracia no es gastar ni organizar algo enorme; es tener una pequeña cita pendiente que dé ganas de que llegue el momento." },
+      palabraNueva: { titulo: "Antojo", contenido: "Antojo también puede ser una idea bonita que aparece de repente. Hoy no hace falta justificar cada gusto: basta con elegir uno que te haga bien." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Que esta noche no se te quede pegada solamente a lo que faltó por hacer. Piensa en ese pequeño gusto que te quieres dar y déjalo como plan para mañana o para cuando se pueda. Descansa; también mereces días sin tanta exigencia." }
+    }
+  },
+  {
+    dia: 353, categoria: "COQUETERÍA CON INTENCIÓN",
+    youtubeId: "oHHcx1hIjuE", cancionTitulo: "You The Man", cancionArtista: "Shyheim",
+    inspiracionCancion: "Una canción con actitud para recordar que el coqueteo también puede ser juego, confianza y una sonrisa.",
+    palabraNueva: { palabra: "磁力", significado: "Una forma figurada de nombrar esa atracción que hace que alguien te llame la atención sin esfuerzo." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy ponte algo que te haga sentir bien contigo, aunque nadie más vaya a verlo. Hay días en los que la mejor versión de uno aparece cuando deja de intentar impresionar y simplemente se siente cómodo en su propia piel. Que hoy te sobre un poquito de esa seguridad." },
+      mensajePrincipal: { titulo: "COQUETERÍA CON INTENCIÓN", contenido: "Reto de coqueteo: cada uno manda una frase que suene inocente, pero que tenga una segunda lectura. Nada de copiar frases de internet; tiene que sonar a ustedes. El otro responde con una frase que siga el juego. Si alguno se ríe antes de terminar de escribir, ya perdió… o ganó, depende de cómo se mire." },
+      palabraNueva: { titulo: "磁力", contenido: "磁力 (cí cí) es una palabra china que significa magnetismo. Aquí la usamos como imagen: esa atracción que no necesita hacer ruido para sentirse." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Hay miradas que dicen más cuando uno no se apresura a explicarlas. Guarda esa chispa para alguien que sepa jugar bonito contigo. Buenas noches; que descanses con una sonrisa cómplice." }
+    }
+  },
+  {
+    dia: 354, categoria: "UN RECUERDO QUE SE QUEDA",
+    youtubeId: "0rvirkTyJ8k", cancionTitulo: "Party's Goin' On", cancionArtista: "Shyheim",
+    inspiracionCancion: "Una melodía cálida para mirar atrás con cariño, sin quedarse viviendo en el pasado.",
+    palabraNueva: { palabra: "Nostalgia", significado: "La mezcla de cariño y añoranza que aparece cuando recordamos algo que tuvo un lugar especial." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Ojalá hoy te encuentres con un recuerdo bonito de esos que aparecen por una canción, un olor o una frase cualquiera. No para quedarte allá, sino para agradecer que hubo momentos capaces de dejarte algo bueno. Que el presente también te regale motivos nuevos." },
+      mensajePrincipal: { titulo: "UN RECUERDO QUE SE QUEDA", contenido: "Cada uno elige un recuerdo compartido —o una anécdota que el otro todavía no conoce— y cuenta tres detalles: qué pasó, qué fue lo más inesperado y qué volvería a repetir. Después escojan una foto, canción u objeto que pueda representar ese momento. No hace falta publicarlo ni convertirlo en una gran producción: es un recuerdo para ustedes." },
+      palabraNueva: { titulo: "Nostalgia", contenido: "La nostalgia no siempre es tristeza. A veces es una manera de reconocer que algo nos importó y que todavía podemos crear momentos igual de valiosos." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Si hoy te visitó un recuerdo, déjalo pasar con cariño. Lo vivido no compite con lo que viene. Cierra el día agradeciendo una cosa que ya pasó y otra que todavía puede suceder. Descansa." }
+    }
+  },
+  {
+    dia: 355, categoria: "UNA NOCHE PARA DOS",
+    youtubeId: "8GliyDgAGQI", cancionTitulo: "Nuthin' But A G Thang", cancionArtista: "Dr. Dre; Snoop Dogg",
+    inspiracionCancion: "Un clásico con actitud para acompañar una noche sin demasiadas reglas y con buena compañía.",
+    palabraNueva: { palabra: "Refugio", significado: "Un lugar, una persona o un instante en el que podemos bajar la guardia y sentirnos en calma." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Que hoy tengas un momento en el que no tengas que demostrar nada, resolverlo todo ni estar disponible para el mundo entero. A veces basta con sentirse en confianza, hablar sin mirar la hora y poder ser uno mismo. Ojalá encuentres un poquito de eso hoy." },
+      mensajePrincipal: { titulo: "UNA NOCHE PARA DOS", contenido: "Armen una noche de refugio: luz suave, una película o música elegida entre los dos y algo sencillo para picar. Cada uno puede escoger una parte del plan. Acuerdo importante: durante un rato, los teléfonos descansan también. Si la conversación se alarga y la película queda de fondo, no se considera un fracaso; puede que el plan haya salido mejor." },
+      palabraNueva: { titulo: "Refugio", contenido: "Un refugio no tiene que ser una casa ni un sitio específico. Puede ser una conversación donde no hay que fingir, una risa compartida o un abrazo que llega justo a tiempo." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Que el día termine en un lugar tranquilo, aunque sea dentro de ti. Si hoy fue pesado, no tienes que llevarlo entero a la cama. Suelta un poco los hombros, respira y descansa." }
+    }
+  },
+  {
+    dia: 356, categoria: "UN POQUITO MÁS CERCA",
+    youtubeId: "FXTh4XLm2VE", cancionTitulo: "You Know How We Do It", cancionArtista: "Ice Cube",
+    inspiracionCancion: "Una canción de groove relajado para acompañar esa confianza que se construye con miradas y conversación.",
+    palabraNueva: { palabra: "Tensión", significado: "La expectativa que se crea cuando algo está por pasar y ambos lo saben, aunque todavía no ocurra." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy te dejo una idea: no todo lo bonito tiene que decirse de golpe. A veces una pausa, una mirada o una frase a media voz hacen que el momento se quede dando vueltas en la cabeza. Que tengas un día ligero y, si aparece una buena oportunidad, no tengas miedo de disfrutarla." },
+      mensajePrincipal: { titulo: "UN POQUITO MÁS CERCA", contenido: "Juego de anticipación, siempre con comodidad para ambos: cada uno escribe tres cosas que le gustaría compartir en una próxima cita —un gesto, un plan o una forma de acercarse— sin explicar demasiado. Intercambien las notas y adivinen cuál de las tres elegiría primero el otro. Si algo no apetece, se cambia sin presión; el juego funciona mejor cuando los dos quieren estar ahí." },
+      palabraNueva: { titulo: "Tensión", contenido: "La tensión puede ser emocionante cuando nace de la confianza y del deseo mutuo. No se trata de presionar ni adivinar límites: se trata de hablar, escuchar y disfrutar el ritmo de ambos." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Hay planes que empiezan mucho antes de la fecha. A veces empiezan con una idea que se queda rondando y una sonrisa difícil de disimular. Que descanses; deja que la expectativa haga su parte." }
+    }
+  },
+  {
+    dia: 357, categoria: "UN DETALLE HECHO A MANO",
+    youtubeId: "jwaRqNDAh-8", cancionTitulo: "Here Come The Hits", cancionArtista: "Shyheim",
+    inspiracionCancion: "Un tema con carácter para acompañar un día de creatividad y pequeños gestos personales.",
+    palabraNueva: { palabra: "Intención", significado: "La decisión consciente que hay detrás de un gesto; aquello que hace que un detalle tenga significado." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy no hace falta comprar nada para sorprender a alguien. A veces un detalle hecho con tiempo, aunque sea pequeño y un poco imperfecto, dice mucho más que algo costoso. Ojalá hoy te nazca hacer algo bonito, incluso si es solamente para ti." },
+      mensajePrincipal: { titulo: "UN DETALLE HECHO A MANO", contenido: "Preparen una nota breve para el otro. Puede ser una mini lista de cinco cosas que te gustan, una frase que te recuerde a esa persona o un dibujo sencillo con una explicación absurda. Si están lejos, una foto de la nota sirve; si están juntos, déjenla en un lugar donde el otro la encuentre sin esperarla. Que sea espontánea, no una tarea escolar." },
+      palabraNueva: { titulo: "Intención", contenido: "La intención se nota en los detalles: no en cuánto costó algo, sino en el cuidado con el que fue pensado y entregado." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Ojalá hoy hayas recibido —o te hayas dado— un gesto que te recuerde que importas. No tiene que ser enorme para quedarse contigo. Buenas noches." }
+    }
+  },
+  {
+    dia: 358, categoria: "UNA CANCIÓN, DOS VERSIONES",
+    youtubeId: "hKgl5-lkT8U", cancionTitulo: "Best Part", cancionArtista: "Daniel Caesar; H.E.R.",
+    inspiracionCancion: "Una canción íntima para pensar en esos momentos en los que dos personas se entienden sin tener que parecerse en todo.",
+    palabraNueva: { palabra: "Sintonía", significado: "La conexión que aparece cuando dos personas encuentran un ritmo común, incluso siendo diferentes." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Que hoy encuentres tu propio ritmo y no sientas que tienes que correr al paso de nadie. Las personas pueden acompañarse sin dejar de ser ellas mismas; de hecho, ahí suele estar lo interesante. Que tengas un día con buena música y menos ruido." },
+      mensajePrincipal: { titulo: "UNA CANCIÓN, DOS VERSIONES", contenido: "Cada uno elige una canción que describa cómo llega hoy y otra que le gustaría escuchar en una cita juntos. Compartan las cuatro y cuenten por qué las escogieron. Después armen una mini lista con las dos favoritas. No hace falta coincidir en todo: el descubrimiento también forma parte de la gracia." },
+      palabraNueva: { titulo: "Sintonía", contenido: "Sintonía no significa pensar igual. Significa encontrar una manera de escucharse y disfrutar el ritmo que pueden construir entre los dos." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Que esta noche te acompañe una canción que te haga bien. Y si alguien te comparte una, escúchala con curiosidad: quizá también te esté mostrando un pedacito de su mundo. Descansa." }
+    }
+  },
+  {
+    dia: 359, categoria: "UN PLAN QUE SE SIENTE",
+    youtubeId: "50GjhhyfN_Q", cancionTitulo: "Come Through", cancionArtista: "H.E.R.; Chris Brown",
+    inspiracionCancion: "Un R&B suave para imaginar una noche cercana, tranquila y sin distracciones.",
+    palabraNueva: { palabra: "Presencia", significado: "Estar de verdad en un momento, con atención y disposición, en lugar de vivirlo con la cabeza en otra parte." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy te deseo algo sencillo, pero no tan fácil de conseguir: estar donde estás. Que el café sepa a café, que una conversación tenga toda tu atención y que no se te escape lo bonito por estar pensando en lo siguiente. Un momento vivido de verdad también puede cambiar el día." },
+      mensajePrincipal: { titulo: "UN PLAN QUE SE SIENTE", contenido: "Diseñen una cita de presencia: una comida sencilla, una caminata o una tarde de charla. La regla es que cada uno proponga una pregunta que normalmente no haría por falta de tiempo: algo que le dé curiosidad, una ilusión actual o una pequeña cosa que quiera aprender del otro. Escuchar sin interrumpir es parte del plan." },
+      palabraNueva: { titulo: "Presencia", contenido: "La presencia es uno de los regalos más discretos: no necesita envoltura, pero se nota cuando alguien te presta atención de verdad." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "No todos los días dejan una gran historia, pero incluso uno sencillo puede sentirse especial cuando lo vivimos con atención. Que descanses y que mañana te encuentre con calma." }
+    }
+  },
+  {
+    dia: 360, categoria: "EL JUEGO DE LAS MIRADAS",
+    youtubeId: "4hYCmPBlmwc", cancionTitulo: "Could've Been", cancionArtista: "H.E.R.; Bryson Tiller",
+    inspiracionCancion: "Una canción con una historia de deseo y posibilidades; perfecta para una jornada de coqueteo más atrevido, sin perder el cuidado.",
+    palabraNueva: { palabra: "Complicidad", significado: "La confianza juguetona de quienes comparten códigos, silencios y una manera particular de entenderse." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy te dejo una pequeña provocación: piensa en esa persona que consigue distraerte con una sola mirada. No hace falta decir su nombre; seguramente ya sabes quién es. Que el día te trate bonito y que no te falten motivos para sonreír de esa manera que intenta disimularlo todo." },
+      mensajePrincipal: { titulo: "EL JUEGO DE LAS MIRADAS", contenido: "Si están juntos, sostengan la mirada unos segundos y luego díganse qué fue lo primero que pensaron. Si están a distancia, hagan el reto por videollamada o envíen una nota de voz describiendo una mirada que recuerden. Después, cada uno puede decir qué gesto del otro le resulta irresistible. Solo vale lo que ambos quieran compartir; el encanto está en la confianza." },
+      palabraNueva: { titulo: "Complicidad", contenido: "La complicidad vuelve especial hasta el silencio más sencillo. Es saber que hay un código entre dos y que ambos disfrutan formar parte de él." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "Hay miradas que se quedan en la memoria más tiempo del que uno admite. Si hoy alguna te hizo sonreír, no la borres tan rápido. Guárdala para cuando vuelvan a encontrarse. Buenas noches." }
+    }
+  },
+  {
+    dia: 361, categoria: "LO QUE TODAVÍA NOS FALTA",
+    youtubeId: "PAFAfhod9TU", cancionTitulo: "Damage", cancionArtista: "H.E.R.",
+    inspiracionCancion: "Una canción sobre el cuidado y la vulnerabilidad; invita a recordar que acercarse también requiere honestidad.",
+    palabraNueva: { palabra: "Promesa", significado: "Un compromiso que cobra sentido cuando se acompaña de acciones, cuidado y voluntad." },
+    cartas: {
+      buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Ya estamos muy cerca del cierre de este recorrido, pero no quiero que se sienta como una despedida anticipada. Prefiero que sea una pausa para mirar todo lo que todavía puede pasar. Hoy regálate una ilusión concreta: algo pequeño que quieras vivir, aprender o compartir." },
+      mensajePrincipal: { titulo: "LO QUE TODAVÍA NOS FALTA", contenido: "Escriban una lista de tres experiencias que todavía les gustaría vivir juntos. Una puede ser sencilla y cercana; otra, algo que requiera organizarse; y la última, una idea un poco loca que por ahora solo exista en papel. Elijan una para intentar cumplirla y pongan una fecha tentativa, sin convertirlo en obligación. Lo importante es que la lista tenga deseos de ambos." },
+      palabraNueva: { titulo: "Promesa", contenido: "Una promesa bonita no es una frase lanzada al aire: es una intención que se cuida con hechos, respeto y constancia." },
+      buenasNoches: { titulo: "Cierra el día con calma", contenido: "No hace falta prometer que todo será perfecto. Es mucho más honesto decir que todavía hay curiosidad, ganas y momentos por descubrir. Guarda una de esas ideas para el próximo capítulo. Descansa." }
+    }
+  }
 ];
