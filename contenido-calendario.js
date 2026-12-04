@@ -1121,11 +1121,11 @@ const CALENDARIO = [
     dia: 353, categoria: "COQUETERÍA CON INTENCIÓN",
     youtubeId: "oHHcx1hIjuE", cancionTitulo: "You The Man", cancionArtista: "Shyheim",
     inspiracionCancion: "Una canción con actitud para recordar que el coqueteo también puede ser juego, confianza y una sonrisa.",
-    palabraNueva: { palabra: "磁力", significado: "Una forma figurada de nombrar esa atracción que hace que alguien te llame la atención sin esfuerzo." },
+    palabraNueva: { palabra: "Magnetismo", significado: "Una forma figurada de nombrar esa atracción que hace que alguien te llame la atención sin esfuerzo." },
     cartas: {
       buenosDias: { titulo: "Un comienzo para ti", contenido: "Buenos días. Hoy ponte algo que te haga sentir bien contigo, aunque nadie más vaya a verlo. Hay días en los que la mejor versión de uno aparece cuando deja de intentar impresionar y simplemente se siente cómodo en su propia piel. Que hoy te sobre un poquito de esa seguridad." },
       mensajePrincipal: { titulo: "COQUETERÍA CON INTENCIÓN", contenido: "Reto de coqueteo: cada uno manda una frase que suene inocente, pero que tenga una segunda lectura. Nada de copiar frases de internet; tiene que sonar a ustedes. El otro responde con una frase que siga el juego. Si alguno se ríe antes de terminar de escribir, ya perdió… o ganó, depende de cómo se mire." },
-      palabraNueva: { titulo: "磁力", contenido: "磁力 (cí cí) es una palabra china que significa magnetismo. Aquí la usamos como imagen: esa atracción que no necesita hacer ruido para sentirse." },
+      palabraNueva: { titulo: "Magnetismo", contenido: "Es esa atracción que no necesita hacer ruido para sentirse. A veces se nota en una mirada, en la conversación o en las ganas de seguir compartiendo tiempo." },
       buenasNoches: { titulo: "Cierra el día con calma", contenido: "Hay miradas que dicen más cuando uno no se apresura a explicarlas. Guarda esa chispa para alguien que sepa jugar bonito contigo. Buenas noches; que descanses con una sonrisa cómplice." }
     }
   },
